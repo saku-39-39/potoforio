@@ -1,0 +1,67 @@
+/* ===== リセット ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== 全体 ===== */
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.8;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+/* ===== セクション共通 ===== */
+section {
+  padding: 120px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* ===== Hero ===== */
+.hero {
+  text-align: left;
+}
+
+.hero h1 {
+  font-size: 56px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.hero h2 {
+  font-size: 24px;
+  font-weight: 400;
+  color: #94a3b8;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 20px;
+  color: #94a3b8;
+}
+
+/* ===== 見出し ===== */
+h2 {
+  font-size: 26px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid #334155;
+  padding-bottom: 10px;
+}
+
+/* ===== Skills ===== */
+.skill-item {
+  margin-bottom: 40px;
+}
+
+.skill-item h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #38bdf8;
+}
+
+.skill-item p {
+  color: #cbd5e1;
+  font-size: 15px;
+}
